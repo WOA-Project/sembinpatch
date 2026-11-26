@@ -1,0 +1,6 @@
+# Exact mode (target is the binary the patch was made from) needs
+# nothing outside the standard library.
+#
+# Semantic mode analyzes the target with patch_gen/patchgen.py:
+pefile
+capstone
